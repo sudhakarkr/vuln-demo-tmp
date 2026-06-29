@@ -4,7 +4,7 @@
   "private": true,
   "description": "Throwaway target to demo the AI vulnerability-remediation flow.",
   "dependencies": {
-    "lodash": "4.17.4"
+    "lodash": "^4.17.19"
   },
   "scripts": {
     "test": "node -e \"require('lodash'); console.log('lodash loads ok')\""
